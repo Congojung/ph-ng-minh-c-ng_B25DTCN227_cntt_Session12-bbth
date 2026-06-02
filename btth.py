@@ -56,7 +56,6 @@ while True:
             total = 0
             for employee in sample_employees:
                 salary = float(employee.get('salary', 0))
-                total += salary
                 print(f"{employee['id']:<4} {employee['name']:<25} {salary:>15,.0f} đ")
             print('-' * 50)
     
